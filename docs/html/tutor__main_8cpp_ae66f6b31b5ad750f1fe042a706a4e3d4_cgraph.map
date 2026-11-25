@@ -1,0 +1,35 @@
+<map id="main" name="main">
+<area shape="rect" id="Node000001" title="Main entry point for the Tutor system application." alt="" coords="5,252,60,277"/>
+<area shape="rect" id="Node000002" href="$classTutor.html#a45748f733e619bd84341de222269c07d" title="Analyzes vehicle passages to detect speed violations." alt="" coords="108,55,288,80"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="33,251,39,218,52,175,74,129,89,108,106,89,112,85,115,89,110,93,93,111,78,132,57,177,45,220,38,252"/>
+<area shape="rect" id="Node000006" href="$classTutor.html#a694ac765fa8f30bb07e3ad42362d8968" title="Returns the current final instant of the analysis period." alt="" coords="113,104,283,129"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="36,251,59,197,80,165,106,139,114,133,117,138,110,143,84,169,64,199,40,253"/>
+<area shape="rect" id="Node000007" href="$classTutor.html#a3d0e5b524c158dcc5dc525c134441898" title="Initializes the Gate objects vector from a Highway object." alt="" coords="131,153,265,179"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="41,250,68,219,107,188,120,181,122,186,109,192,72,222,45,253"/>
+<area shape="rect" id="Node000010" href="$classTutor.html#a4b43e4009acebdc6d5f1fb16f7c13fea" title="Loads vehicle passage data from a file." alt="" coords="119,203,277,228"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="59,253,107,237,134,229,135,234,109,242,61,258"/>
+<area shape="rect" id="Node000011" href="$classHighway.html#a8b5dc556c530b19720d4409c385f75fe" title="Load the highway configuration from a file." alt="" coords="113,252,283,277"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="60,262,99,262,99,267,60,267"/>
+<area shape="rect" id="Node000013" href="$classTutor.html#a8440623d19b8a355279655937c49a1fc" title="Displays available commands and usage instructions." alt="" coords="135,301,261,327"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="61,271,109,286,139,295,137,300,107,291,59,276"/>
+<area shape="rect" id="Node000014" href="$classTutor.html#a6385c375181a6099c74d4c7b0aa121a4" title="Resets the Tutor system to its initial state." alt="" coords="151,351,245,376"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="46,276,72,306,109,336,138,348,136,353,107,340,69,310,42,279"/>
+<area shape="rect" id="Node000015" href="$classTutor.html#adb2b22a42c0fd6dc0162cb03b19b628c" title="Advances the system time to a new instant and analyzes violations." alt="" coords="139,400,257,425"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="41,277,64,330,84,360,110,385,127,396,125,400,106,389,80,363,60,332,36,279"/>
+<area shape="rect" id="Node000017" href="$classTutor.html#a2993916014de9e6e89c4fad7351ca88f" title="Displays complete system statistics." alt="" coords="151,449,245,475"/>
+<area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="38,277,45,309,58,352,79,397,93,417,110,435,139,451,136,455,106,439,89,420,74,399,53,354,40,310,33,278"/>
+<area shape="rect" id="Node000003" href="$classTutor.html#acac7638f84c7e574e04bcb5d8693eb77" title="Calculates new avarage speed and increments the total number of car whose avarage speed is knwown." alt="" coords="339,5,523,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="258,52,357,31,358,36,259,57"/>
+<area shape="rect" id="Node000004" href="$classTutor.html#a797fb4a222d3e0cee94e77452f54d5bb" title="Calculates the avarage speed [Km/h] of a car between two gates." alt="" coords="367,55,495,80"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="289,65,354,65,354,70,289,70"/>
+<area shape="rect" id="Node000005" href="$structViolation.html#a325603ee35082f1bdc631a1203c6038f" title="Prints the violation details to standard output." alt="" coords="372,104,491,129"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="259,77,359,99,358,104,258,83"/>
+<area shape="rect" id="Node000008" href="$classHighway.html#af256942a99b8aadb51731b7ee8b95485" title="Return the number of gates in the highway." alt="" coords="346,153,517,179"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="265,163,332,163,332,169,265,169"/>
+<area shape="rect" id="Node000009" href="$classHighway.html#ab964f4159a79f1829eee1cb29d1b6744" title="Gets a const reference to the vector of gates." alt="" coords="338,203,525,228"/>
+<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="259,176,358,197,357,202,258,181"/>
+<area shape="rect" id="Node000012" href="$classHighway.html#a3cfca107205e92cd2f616de4644013d9" title="Validate the highway configuration." alt="" coords="362,252,501,277"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="284,262,348,262,348,267,284,267"/>
+<area shape="rect" id="Node000016" href="$classTutor.html#a657542f701ff378943851b5139ef6d48" title="Converts string to double." alt="" coords="336,400,527,425"/>
+<area shape="poly" id="edge15_Node000015_Node000016" title=" " alt="" coords="258,410,322,410,322,415,258,415"/>
+</map>

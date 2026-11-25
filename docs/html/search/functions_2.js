@@ -1,0 +1,21 @@
+var searchData=
+[
+  ['gate_0',['Gate',['../classGate.html#a83b8bb2d537891dc4fff96e587108d2b',1,'Gate']]],
+  ['gate_5fbetween_5fjunctions_1',['gate_between_junctions',['../classSimulator.html#a0fe1039547c0bb4446a5cd8a29385b71',1,'Simulator']]],
+  ['generate_5fcars_2',['generate_cars',['../classSimulator.html#a759ffbb8c0175698f5b083496de55c46',1,'Simulator']]],
+  ['generate_5fplate_3',['generate_plate',['../classSimulator.html#a8093b47dfb4f0fb7c96dac0372d0dd49',1,'Simulator']]],
+  ['generate_5fspeed_5fprofile_4',['generate_speed_profile',['../classSimulator.html#a35ce3d653d66db3fdc6baa616711ad33',1,'Simulator']]],
+  ['get_5fcars_5fcounter_5',['get_cars_counter',['../classGate.html#a015a52ff9ed3424e62785636833e295a',1,'Gate']]],
+  ['get_5fdistance_6',['get_distance',['../classGate.html#a357b665b26082b4e26fd33fab58d89ce',1,'Gate']]],
+  ['get_5ffinal_5finstant_7',['get_final_instant',['../classTutor.html#a694ac765fa8f30bb07e3ad42362d8968',1,'Tutor']]],
+  ['get_5fid_8',['get_id',['../classGate.html#adf9e7fd0bd282054e26e327a0baf6bd1',1,'Gate']]],
+  ['get_5finstant_9',['get_instant',['../classGate.html#a3f8598f47eb4cfcb20a184e851ef2b8f',1,'Gate']]],
+  ['get_5fpassages_10',['get_passages',['../classGate.html#a192222600fdb3bf40f13387d61bc43cc',1,'Gate']]],
+  ['get_5fspeed_11',['get_speed',['../classTutor.html#a1d824327eda52f68ec2677cf6ed6bf32',1,'Tutor']]],
+  ['getgate_12',['getGate',['../classHighway.html#a93525bd73d561d071baa6ea5bd8062ba',1,'Highway']]],
+  ['getjunction_13',['getJunction',['../classHighway.html#af5c46dadfe2ab7d5b358e4e20dfa8dea',1,'Highway']]],
+  ['getsizegates_14',['getsizeGates',['../classHighway.html#af256942a99b8aadb51731b7ee8b95485',1,'Highway']]],
+  ['getsizejunctions_15',['getsizeJunctions',['../classHighway.html#aa867b68d4f43508834a0055a0334d02f',1,'Highway']]],
+  ['getvectorgates_16',['getvectorGates',['../classHighway.html#ab964f4159a79f1829eee1cb29d1b6744',1,'Highway']]],
+  ['getvectorjunctions_17',['getvectorJunctions',['../classHighway.html#a98a347fc85cd397cfaa4da8eac60b70c',1,'Highway']]]
+];

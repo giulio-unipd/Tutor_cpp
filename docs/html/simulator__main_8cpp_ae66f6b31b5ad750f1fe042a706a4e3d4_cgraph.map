@@ -1,0 +1,23 @@
+<map id="main" name="main">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,89,60,114"/>
+<area shape="rect" id="Node000002" href="$classHighway.html#a8b5dc556c530b19720d4409c385f75fe" title="Load the highway configuration from a file." alt="" coords="108,51,279,77"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="59,93,124,77,126,82,61,98"/>
+<area shape="rect" id="Node000004" href="$classSimulator.html#aa2de7e32b04cc3e8fc60aec23997621b" title="Runs the traffic simulation." alt="" coords="136,113,251,138"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="60,103,123,112,122,117,60,108"/>
+<area shape="rect" id="Node000003" href="$classHighway.html#a3cfca107205e92cd2f616de4644013d9" title="Validate the highway configuration." alt="" coords="355,31,493,57"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="279,54,341,49,341,54,279,59"/>
+<area shape="rect" id="Node000005" href="$classSimulator.html#a759ffbb8c0175698f5b083496de55c46" title="Generates all cars used in the simulation." alt="" coords="331,81,517,106"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="251,115,318,105,319,111,251,120"/>
+<area shape="rect" id="Node000008" href="$classSimulator.html#a765b0a5ae2dedf22926a35be277f1674" title="Writes the gate passage data to Passages.txt." alt="" coords="327,137,521,162"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="251,129,313,135,313,140,251,134"/>
+<area shape="rect" id="Node000011" href="$classSimulator.html#a123c394fd93a2952c0552ef4c704096c" title="Writes the simulation run data to Runs.txt." alt="" coords="343,186,505,211"/>
+<area shape="poly" id="edge10_Node000004_Node000011" title=" " alt="" coords="228,136,327,171,359,180,357,185,326,176,227,141"/>
+<area shape="rect" id="Node000006" href="$classSimulator.html#a8093b47dfb4f0fb7c96dac0372d0dd49" title="Generates a random car license plate." alt="" coords="587,5,737,45"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="475,78,521,65,583,47,585,52,522,71,476,83"/>
+<area shape="rect" id="Node000007" href="$classSimulator.html#a35ce3d653d66db3fdc6baa616711ad33" title="Generates a random speed profile for a car." alt="" coords="587,69,737,109"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="517,89,573,88,573,93,517,94"/>
+<area shape="rect" id="Node000009" href="$classSimulator.html#a0fe1039547c0bb4446a5cd8a29385b71" title="Computes which gates are located between each pair of junctions." alt="" coords="569,133,755,173"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="521,148,555,149,555,154,521,154"/>
+<area shape="rect" id="Node000010" href="$classSimulator.html#a03bd3201c06ee9f07593186286d33bef" title="Computes the time at which a car reaches a given position." alt="" coords="576,198,748,223"/>
+<area shape="poly" id="edge9_Node000008_Node000010" title=" " alt="" coords="477,159,522,171,601,192,600,197,521,176,476,165"/>
+</map>

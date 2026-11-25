@@ -1,0 +1,21 @@
+<map id="Highway.h" name="Highway.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="273,5,362,31"/>
+<area shape="rect" id="Node000002" href="$Highway_8cpp.html" title=" " alt="" coords="5,79,109,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="263,37,100,81,99,76,262,32"/>
+<area shape="rect" id="Node000003" href="$Simulator_8cpp.html" title=" " alt="" coords="75,152,186,177"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="260,35,215,53,174,81,160,98,149,117,136,153,131,151,144,115,155,95,170,77,212,48,258,30"/>
+<area shape="rect" id="Node000004" href="$Simulator_8h.html" title=" " alt="" coords="184,79,280,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="295,41,248,80,244,76,292,37"/>
+<area shape="rect" id="Node000005" href="$simulator__main_8cpp.html" title="Main application for the highway traffic simulator generation." alt="" coords="210,152,361,177"/>
+<area shape="poly" id="edge10_Node000001_Node000005" title=" " alt="" coords="314,45,291,152,285,151,309,44"/>
+<area shape="rect" id="Node000006" href="$Tutor_8cpp.html" title=" " alt="" coords="385,152,465,177"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="337,41,419,150,415,153,332,44"/>
+<area shape="rect" id="Node000007" href="$Tutor_8h.html" title=" " alt="" coords="406,79,471,104"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="350,35,420,76,417,81,348,40"/>
+<area shape="rect" id="Node000008" href="$tutor__main_8cpp.html" title="Main application for the Highway Tutor monitoring system." alt="" coords="489,152,609,177"/>
+<area shape="poly" id="edge11_Node000001_Node000008" title=" " alt="" coords="377,29,431,48,484,76,504,94,522,114,545,150,541,153,517,118,501,98,481,81,429,52,375,34"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="206,114,149,154,146,150,203,110"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="251,113,279,150,275,153,247,117"/>
+<area shape="poly" id="edge8_Node000007_Node000006" title=" " alt="" coords="437,118,430,152,425,151,431,117"/>
+<area shape="poly" id="edge9_Node000007_Node000008" title=" " alt="" coords="469,109,533,150,530,154,467,114"/>
+</map>

@@ -1,0 +1,30 @@
+<map id="tutor_main.cpp" name="tutor_main.cpp">
+<area shape="rect" id="Node000001" title="Main application for the Highway Tutor monitoring system." alt="" coords="409,5,529,31"/>
+<area shape="rect" id="Node000002" href="$Tutor_8h.html" title=" " alt="" coords="255,79,320,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="441,33,331,76,329,71,439,28"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="154,225,213,251"/>
+<area shape="poly" id="edge15_Node000001_Node000005" title=" " alt="" coords="409,32,313,50,203,77,151,94,105,112,70,132,47,153,43,165,47,176,61,188,84,200,142,222,140,227,82,205,58,192,42,179,37,165,42,151,66,128,103,108,149,89,201,72,312,45,408,26"/>
+<area shape="rect" id="Node000006" href="$Highway_8h.html" title=" " alt="" coords="367,152,456,177"/>
+<area shape="poly" id="edge13_Node000001_Node000006" title=" " alt="" coords="466,32,423,140,418,138,461,30"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="437,225,517,251"/>
+<area shape="poly" id="edge14_Node000001_Node000007" title=" " alt="" coords="472,31,478,211,473,211,466,31"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="531,79,606,104"/>
+<area shape="poly" id="edge16_Node000001_Node000010" title=" " alt="" coords="486,29,543,68,540,73,483,33"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="631,79,717,104"/>
+<area shape="poly" id="edge17_Node000001_Node000011" title=" " alt="" coords="503,28,629,72,627,77,501,33"/>
+<area shape="rect" id="Node000003" href="$Gate_8h.html" title=" " alt="" coords="57,152,123,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="257,107,136,150,134,145,255,102"/>
+<area shape="poly" id="edge11_Node000002_Node000005" title=" " alt="" coords="256,105,219,124,203,137,190,153,181,182,181,212,176,212,176,182,185,151,199,133,216,119,253,100"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="309,102,381,143,378,147,306,106"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="315,225,377,251"/>
+<area shape="poly" id="edge12_Node000002_Node000008" title=" " alt="" coords="295,103,339,211,334,213,290,105"/>
+<area shape="rect" id="Node000009" href="$Violation_8h.html" title=" " alt="" coords="199,152,291,177"/>
+<area shape="poly" id="edge9_Node000002_Node000009" title=" " alt="" coords="283,106,261,142,256,139,278,103"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,225,129,251"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="89,178,78,213,73,211,84,177"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="107,175,159,215,156,219,103,179"/>
+<area shape="poly" id="edge7_Node000006_Node000005" title=" " alt="" coords="375,180,227,226,225,221,374,175"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="424,176,459,213,455,217,420,179"/>
+<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="403,179,368,217,364,213,399,176"/>
+<area shape="poly" id="edge10_Node000009_Node000005" title=" " alt="" coords="237,179,204,217,200,213,233,176"/>
+</map>

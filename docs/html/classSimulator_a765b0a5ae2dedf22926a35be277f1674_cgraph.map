@@ -1,0 +1,7 @@
+<map id="Simulator::write_passages" name="Simulator::write_passages">
+<area shape="rect" id="Node000001" title="Writes the gate passage data to Passages.txt." alt="" coords="5,42,200,67"/>
+<area shape="rect" id="Node000002" href="$classSimulator.html#a0fe1039547c0bb4446a5cd8a29385b71" title="Computes which gates are located between each pair of junctions." alt="" coords="248,5,433,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="200,40,234,36,235,41,200,45"/>
+<area shape="rect" id="Node000003" href="$classSimulator.html#a03bd3201c06ee9f07593186286d33bef" title="Computes the time at which a car reaches a given position." alt="" coords="255,70,427,95"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="200,63,241,68,241,74,200,69"/>
+</map>

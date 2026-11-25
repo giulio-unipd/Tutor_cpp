@@ -1,0 +1,7 @@
+<map id="Tutor::load_gates" name="Tutor::load_gates">
+<area shape="rect" id="Node000001" title="Initializes the Gate objects vector from a Highway object." alt="" coords="5,31,139,56"/>
+<area shape="rect" id="Node000002" href="$classHighway.html#af256942a99b8aadb51731b7ee8b95485" title="Return the number of gates in the highway." alt="" coords="195,5,365,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="139,33,181,27,181,33,139,38"/>
+<area shape="rect" id="Node000003" href="$classHighway.html#ab964f4159a79f1829eee1cb29d1b6744" title="Gets a const reference to the vector of gates." alt="" coords="187,55,373,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="139,48,173,52,173,58,139,54"/>
+</map>

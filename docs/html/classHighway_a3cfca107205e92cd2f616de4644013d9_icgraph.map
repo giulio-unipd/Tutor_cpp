@@ -1,0 +1,7 @@
+<map id="Highway::validate" name="Highway::validate">
+<area shape="rect" id="Node000001" title="Validate the highway configuration." alt="" coords="327,5,465,31"/>
+<area shape="rect" id="Node000002" href="$classHighway.html#a8b5dc556c530b19720d4409c385f75fe" title="Load the highway configuration from a file." alt="" coords="108,5,279,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="313,21,279,21,279,15,313,15"/>
+<area shape="rect" id="Node000003" href="$simulator__main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,5,60,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>

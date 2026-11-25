@@ -1,0 +1,5 @@
+src/simulator
+test/*
+.vscode/settings.json
+desktop.ini
+build/*

@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['gate_0',['GATE',['../Highway_8h.html#a16b11be27a8e9362dd122c4d879e01aeac00a9212e2a45c125c4e3ca32bbfc0f8',1,'Highway.h']]],
+  ['gate_1',['Gate',['../classGate.html',1,'Gate'],['../classGate.html#a83b8bb2d537891dc4fff96e587108d2b',1,'Gate::Gate()']]],
+  ['gate_2ecpp_2',['Gate.cpp',['../Gate_8cpp.html',1,'']]],
+  ['gate_2eh_3',['Gate.h',['../Gate_8h.html',1,'']]],
+  ['gate_5fbetween_5fjunctions_4',['gate_between_junctions',['../classSimulator.html#a0fe1039547c0bb4446a5cd8a29385b71',1,'Simulator']]],
+  ['gates_5',['gates',['../classHighway.html#a53a65607524bed42d11cb79f5d7af88d',1,'Highway::gates'],['../classTutor.html#a49ef2db13c84af60d88c3d4bbb83384d',1,'Tutor::gates']]],
+  ['generate_5fcars_6',['generate_cars',['../classSimulator.html#a759ffbb8c0175698f5b083496de55c46',1,'Simulator']]],
+  ['generate_5fplate_7',['generate_plate',['../classSimulator.html#a8093b47dfb4f0fb7c96dac0372d0dd49',1,'Simulator']]],
+  ['generate_5fspeed_5fprofile_8',['generate_speed_profile',['../classSimulator.html#a35ce3d653d66db3fdc6baa616711ad33',1,'Simulator']]],
+  ['get_5fcars_5fcounter_9',['get_cars_counter',['../classGate.html#a015a52ff9ed3424e62785636833e295a',1,'Gate']]],
+  ['get_5fdistance_10',['get_distance',['../classGate.html#a357b665b26082b4e26fd33fab58d89ce',1,'Gate']]],
+  ['get_5ffinal_5finstant_11',['get_final_instant',['../classTutor.html#a694ac765fa8f30bb07e3ad42362d8968',1,'Tutor']]],
+  ['get_5fid_12',['get_id',['../classGate.html#adf9e7fd0bd282054e26e327a0baf6bd1',1,'Gate']]],
+  ['get_5finstant_13',['get_instant',['../classGate.html#a3f8598f47eb4cfcb20a184e851ef2b8f',1,'Gate']]],
+  ['get_5fpassages_14',['get_passages',['../classGate.html#a192222600fdb3bf40f13387d61bc43cc',1,'Gate']]],
+  ['get_5fspeed_15',['get_speed',['../classTutor.html#a1d824327eda52f68ec2677cf6ed6bf32',1,'Tutor']]],
+  ['getgate_16',['getGate',['../classHighway.html#a93525bd73d561d071baa6ea5bd8062ba',1,'Highway']]],
+  ['getjunction_17',['getJunction',['../classHighway.html#af5c46dadfe2ab7d5b358e4e20dfa8dea',1,'Highway']]],
+  ['getsizegates_18',['getsizeGates',['../classHighway.html#af256942a99b8aadb51731b7ee8b95485',1,'Highway']]],
+  ['getsizejunctions_19',['getsizeJunctions',['../classHighway.html#aa867b68d4f43508834a0055a0334d02f',1,'Highway']]],
+  ['getvectorgates_20',['getvectorGates',['../classHighway.html#ab964f4159a79f1829eee1cb29d1b6744',1,'Highway']]],
+  ['getvectorjunctions_21',['getvectorJunctions',['../classHighway.html#a98a347fc85cd397cfaa4da8eac60b70c',1,'Highway']]],
+  ['giulio_22',['Giulio',['../index.html#autotoc_md7',1,'Sacchetto Giulio'],['../index.html#autotoc_md8',1,'Semenzato Giulio']]]
+];

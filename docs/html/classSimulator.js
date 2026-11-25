@@ -1,0 +1,26 @@
+var classSimulator =
+[
+    [ "Simulator", "classSimulator.html#a031573bfcfe2e0f5c9539bcc1c7fc5d9", null ],
+    [ "Simulator", "classSimulator.html#abecd40d582ce08669ddb6380119c8f10", null ],
+    [ "Simulator", "classSimulator.html#ae354386b027ce444626817d625d834ed", null ],
+    [ "gate_between_junctions", "classSimulator.html#a0fe1039547c0bb4446a5cd8a29385b71", null ],
+    [ "generate_cars", "classSimulator.html#a759ffbb8c0175698f5b083496de55c46", null ],
+    [ "generate_plate", "classSimulator.html#a8093b47dfb4f0fb7c96dac0372d0dd49", null ],
+    [ "generate_speed_profile", "classSimulator.html#a35ce3d653d66db3fdc6baa616711ad33", null ],
+    [ "run", "classSimulator.html#aa2de7e32b04cc3e8fc60aec23997621b", null ],
+    [ "time_in_pos", "classSimulator.html#a03bd3201c06ee9f07593186286d33bef", null ],
+    [ "write_passages", "classSimulator.html#a765b0a5ae2dedf22926a35be277f1674", null ],
+    [ "write_runs", "classSimulator.html#a123c394fd93a2952c0552ef4c704096c", null ],
+    [ "CARS", "classSimulator.html#a8f2383a2ff8fb716bd4cf8f3ce7ef176", null ],
+    [ "HW", "classSimulator.html#a98d033104a94a27fcca34df9019c658d", null ],
+    [ "MAX_DURATION", "classSimulator.html#a11cd8f27972c112c23321fe28caa837e", null ],
+    [ "MAX_SPEED", "classSimulator.html#a3aa7ed7fd2604d21ab44d48fd4f8dd4b", null ],
+    [ "MAX_TIME", "classSimulator.html#aafe2854948b3eba6a2d12b5c0039d587", null ],
+    [ "MIN_DURATION", "classSimulator.html#ac6b99ca0e07043e046f19c82c075d94b", null ],
+    [ "MIN_SPEED", "classSimulator.html#a5c777afb707020eba49ff427a9034a0b", null ],
+    [ "MIN_TIME", "classSimulator.html#a95773c3e6f5a00b7725079f298028359", null ],
+    [ "N_CARS", "classSimulator.html#a81a4943f32fb63c6b601918487a78b45", null ],
+    [ "TESTING", "classSimulator.html#a18e82a5045911c295a79e94b46f942cb", null ],
+    [ "TESTING_GATES", "classSimulator.html#ad7638daef662a5f3563c38a499e9d239", null ],
+    [ "TESTING_JUNCTIONS", "classSimulator.html#ad2b883b7a3efbddf65c747ec39570633", null ]
+];

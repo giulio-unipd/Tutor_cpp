@@ -1,0 +1,63 @@
+//Author: Semenzato Giulio
+
+/*!
+ * 
+ *
+ * \mainpage Highway Tutor Simulator
+ *
+ * # Introduction
+ *
+ * This project simulates a highway tutor system with the specifications given by the course professor.
+ *
+ * ## How to set up the system to compile the project with CMake
+ *
+ * 1. Open the terminal and enter the project root
+ * 2. Run the command: `cmake -S . -B build`
+ * 3. Run the command: `cmake --build build`
+ *
+ * After the build section, two executables will be generated in the `build/` directory:
+ *
+ * - `simulator`
+ * - `tutor`
+ *
+ * ## Executables description
+ *
+ * ###simulator  
+ * This executable generates:
+ * - `Data/Runs.txt`
+ * - `Data/Passages.txt`
+ *
+ * ###tutor
+ * This executable shows the violations and statistics of the simulated highway.
+ *
+ * ---
+ *
+ * # Responsibilities
+ *
+ * Files listed by the author:
+ *
+ * ## Sacchetto Giulio
+ *
+ * - src/Highway.cpp
+ * - include/Highway.h
+ * - include/Car.h
+ * - CMakeLists.txt
+ *
+ * ## Semenzato Giulio
+ *
+ * - src/Simulator.cpp
+ * - src/simulator_main.cpp
+ * - include/Simulator.h
+ * - docs/mainpage.dox
+ * - Doxyfile
+ *
+ * ## Fraccaro Jacopo
+ *
+ * - src/Tutor.cpp
+ * - src/Violation.cpp
+ * - src/Gate.cpp
+ * - src/tutor_main.cpp
+ * - include/Tutor.h
+ * - include/Violation.h
+ * - include/Gate.h
+ */

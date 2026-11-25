@@ -1,0 +1,7 @@
+<map id="Tutor::convert_to_seconds" name="Tutor::convert_to_seconds">
+<area shape="rect" id="Node000001" title="Converts string to double." alt="" coords="275,5,465,31"/>
+<area shape="rect" id="Node000002" href="$classTutor.html#adb2b22a42c0fd6dc0162cb03b19b628c" title="Advances the system time to a new instant and analyzes violations." alt="" coords="108,5,227,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="261,21,227,21,227,15,261,15"/>
+<area shape="rect" id="Node000003" href="$tutor__main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Main entry point for the Tutor system application." alt="" coords="5,5,60,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>

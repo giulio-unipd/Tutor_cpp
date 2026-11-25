@@ -1,0 +1,9 @@
+<map id="Simulator::time_in_pos" name="Simulator::time_in_pos">
+<area shape="rect" id="Node000001" title="Computes the time at which a car reaches a given position." alt="" coords="513,5,685,31"/>
+<area shape="rect" id="Node000002" href="$classSimulator.html#a765b0a5ae2dedf22926a35be277f1674" title="Writes the gate passage data to Passages.txt." alt="" coords="271,5,465,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="499,21,466,21,466,15,499,15"/>
+<area shape="rect" id="Node000003" href="$classSimulator.html#aa2de7e32b04cc3e8fc60aec23997621b" title="Runs the traffic simulation." alt="" coords="108,5,223,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="257,21,223,21,223,15,257,15"/>
+<area shape="rect" id="Node000004" href="$simulator__main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,5,60,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>
