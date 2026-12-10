@@ -1,5 +1,5 @@
 /**
-*  @author      Semenzato Giulio
+*  @author Sacchetto Giulio
 */
 
 #ifndef SIMULATOR_H

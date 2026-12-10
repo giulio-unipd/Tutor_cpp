@@ -32,24 +32,17 @@ We used Doxygen version 1.16.0 to generate the documentation.
 
 Files listed by the author:
 
-### Semenzato Giulio
-
+### Sacchetto Giulio
 - `src/Simulator.cpp`
 - `src/simulator_main.cpp`
 - `include/Simulator.h`
 - `docs/mainpage.md`
 - `README.txt`
 - `Doxyfile`
-
-### Sacchetto Giulio
-
 - `src/Highway.cpp`
 - `include/Highway.h`
 - `include/Car.h`
 - `CMakeLists.txt`
-
-### Fraccaro Jacopo
-
 - `src/Tutor.cpp`
 - `src/Violation.cpp`
 - `src/Gate.cpp`

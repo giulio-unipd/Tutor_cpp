@@ -1,5 +1,5 @@
 /**
-*  @author Fraccaro Jacopo
+*  @author Sacchetto Giulio
 */
 
 #ifndef GATE_H
